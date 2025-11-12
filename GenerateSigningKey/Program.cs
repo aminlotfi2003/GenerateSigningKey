@@ -1,0 +1,3 @@
+﻿using System.Security.Cryptography;
+
+Console.WriteLine(Convert.ToBase64String(RandomNumberGenerator.GetBytes(32)));
